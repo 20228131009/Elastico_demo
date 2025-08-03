@@ -1,0 +1,36 @@
+[2025-07-16 09:23:00] [info] client.go:244 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Alice To:Bob Value:50 TxID:0x38bfc32b7718c68e5b7f0cbd1ca03e97fb55c73a40ed58259d9200df33658300
+
+[2025-07-16 09:23:06] [info] client.go:244 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Dave To:Bob Value:50 TxID:0x35bfc37aa4312c9cb40532c211075a8c67c741f35250a33cf4d0a2bd00b89646
+
+[2025-07-16 09:23:20] [info] client.go:244 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Bob To:Charlie Value:50 TxID:0x3147ee2ccff5fb49fbda2d8d589a6201054082fdb711cf00bdb7892f0c10ade3
+
+[2025-07-16 09:23:47] [info] client.go:100 ELASTICO/Elastico/client.NewClient.func1 [Client] 为交易 0x38bfc32b7718c68e5b7f0cbd1ca03e97fb55c73a40ed58259d9200df33658300 创建新的响应状态
+[2025-07-16 09:23:47] [info] client.go:100 ELASTICO/Elastico/client.NewClient.func1 [Client] 为交易 0x35bfc37aa4312c9cb40532c211075a8c67c741f35250a33cf4d0a2bd00b89646 创建新的响应状态
+[2025-07-16 09:23:47] [info] client.go:100 ELASTICO/Elastico/client.NewClient.func1 [Client] 为交易 0x3147ee2ccff5fb49fbda2d8d589a6201054082fdb711cf00bdb7892f0c10ade3 创建新的响应状态
+[2025-07-16 09:23:47] [info] client.go:194 ELASTICO/Elastico/client.NewClient.func1 [Client] 交易 0x38bfc32b7718c68e5b7f0cbd1ca03e97fb55c73a40ed58259d9200df33658300 已收到超过半数节点返回相同结果(成功)，成功节点数: 5，失败节点数: 0
+
+[2025-07-16 09:23:47] [info] client.go:198 ELASTICO/Elastico/client.NewClient.func1 [Client] 执行结果: {
+"nodeID": "ALL NODES",
+"timeStamp": 1752628980,
+"result": "0x38bfc32b7718c68e5b7f0cbd1ca03e97fb55c73a40ed58259d9200df33658300",
+"error": "nil"
+}
+
+[2025-07-16 09:23:47] [info] client.go:194 ELASTICO/Elastico/client.NewClient.func1 [Client] 交易 0x35bfc37aa4312c9cb40532c211075a8c67c741f35250a33cf4d0a2bd00b89646 已收到超过半数节点返回相同结果(成功)，成功节点数: 5，失败节点数: 0
+
+[2025-07-16 09:23:47] [info] client.go:198 ELASTICO/Elastico/client.NewClient.func1 [Client] 执行结果: {
+"nodeID": "ALL NODES",
+"timeStamp": 1752628986,
+"result": "0x35bfc37aa4312c9cb40532c211075a8c67c741f35250a33cf4d0a2bd00b89646",
+"error": "nil"
+}
+
+[2025-07-16 09:23:47] [info] client.go:194 ELASTICO/Elastico/client.NewClient.func1 [Client] 交易 0x3147ee2ccff5fb49fbda2d8d589a6201054082fdb711cf00bdb7892f0c10ade3 已收到超过半数节点返回相同结果(成功)，成功节点数: 5，失败节点数: 0
+
+[2025-07-16 09:23:47] [info] client.go:198 ELASTICO/Elastico/client.NewClient.func1 [Client] 执行结果: {
+"nodeID": "ALL NODES",
+"timeStamp": 1752629000,
+"result": "0x3147ee2ccff5fb49fbda2d8d589a6201054082fdb711cf00bdb7892f0c10ade3",
+"error": "nil"
+}
+

@@ -1,0 +1,65 @@
+[2025-07-14 00:06:45] [info] main.go:23 main.main 初始化日志
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node1),NodeID(ec7e39bcbd4047fe6c61849ca00819bbf71b2c2e550acaf35e3d84867e82f275dcda137087212deae2bc93eb08e6e5d7ecd183dfd1757e88343d767e96ed7b88),url:localhost:9000
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node1等待挖矿结果...
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node1) will be started at localhost:9000...
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node2),NodeID(4d63e62865ee826ad9c998ef7782964774ffc718684c9c7e9cae0ae13f515e77104394908dab1f7ede3f1f417b7f54871962357d5acbd439ee92d4f39b211922),url:localhost:9001
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node2等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node2) will be started at localhost:9001...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node3),NodeID(e8442c6aabf40b9dfad66c29169d6528683da7bcca7f929cbd6412b332eb471e4877f34bf388de212314c1fd7a410a97f2f551672a552040262e1995d3061fb7),url:localhost:9002
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node3等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node3) will be started at localhost:9002...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node4),NodeID(d3bca959afe937197cf3ed33c1af42fd5d8a2b5bbfceb8028ab94dc9d0773a5126e1afd8ffd4f2e6cdd418898e7bace0c87719957dc6d1b18707e3dcb049fd2e),url:localhost:9003
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node4等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node4) will be started at localhost:9003...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node5),NodeID(c2268e36b1cbcd7a87817253a6ec09b874117991a74c32c6aa00a5601036d3f19f9d50397d84b6f6bc55097d330832d39845b8e8e61eb3eb1b87c9002576903d),url:localhost:9004
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node5等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node5) will be started at localhost:9004...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node6),NodeID(7f5c84b39557d53010981600384b15a3d08ef546a87d593bef137d0d5af8a9bd401c8caab04e83071c0f0726147e852b92eaeb382efa066cff78626b30e3386b),url:localhost:9005
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node6等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node6) will be started at localhost:9005...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:45] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node7),NodeID(98e6db2f4c2a18613b28319a43d03ad7183c5c980669a3fa63993c03b32f27300f0ef07cbcc2098610b7ac960c5261bb68c9a75e9418ae79da013ca8e7fec832),url:localhost:9006
+
+[2025-07-14 00:06:45] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node7等待挖矿结果...
+[2025-07-14 00:06:45] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node7) will be started at localhost:9006...
+
+[2025-07-14 00:06:45] [info] block.go:95 ELASTICO/Elastico/block.(*Block).CalculateHash 计算区块的哈希值为(0x090c5437ef0f2dbd451e3421273aa49073c5acc2ba458f60b3257ad6f777fc6a)
+
+[2025-07-14 00:06:46] [info] node.go:196 ELASTICO/Elastico/network.NewNode [Network] 节点生成成功,NodeName(Node8),NodeID(4695dd3f1f1107a67aca5081b7da74eb87bcd5b8fd29678e0793550efea62fc107a42e3f45686f3b489784905a2b9f3ce88f421e05b9bb4e7f8c4e6d927d5972),url:localhost:9007
+
+[2025-07-14 00:06:46] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node8等待挖矿结果...
+[2025-07-14 00:06:46] [info] consensusInterface.go:78 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize ConsensusNode(Node8) will be started at localhost:9007...
+
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:55] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:56] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖
+[2025-07-14 00:06:56] [info] consensusInterface.go:80 ELASTICO/Elastico/network.(*ConsensusNode).HttpInitialize 开挖

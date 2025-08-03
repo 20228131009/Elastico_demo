@@ -1,0 +1,54 @@
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node1开始处理3个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node1已收到2个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node1已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node1收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node1) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node3开始处理4个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node1初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node3已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node1已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node3已收到2个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node3已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node3收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node3) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node3初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node3已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node2开始处理2个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node6开始处理3个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node7开始处理2个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node5开始处理2个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node4开始处理3个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node2已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node7已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node5已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node5收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] node.go:1793 ELASTICO/Elastico/network.(*Node).resolveCommissionMenuMsg [Network] 节点Node8开始处理3个委员会目录消息
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node6已收到2个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node7收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node8已收到2个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node7) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node4已收到2个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node2收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node8已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node2) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node8收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node2初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node8) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node5) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node8初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node4已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node6已收到3个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node6收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node5初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node6) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node6初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node8已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node7初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node5已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node6已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node2已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node7已收到1个相同的委员会目录消息，需要3个才能初始化
+[2025-07-14 15:13:00] [info] node.go:715 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node4收到足够的委员会目录消息，开始初始化
+[2025-07-14 15:13:00] [info] pow_impl.go:125 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node4) not mining, ignoring StopMining call
+[2025-07-14 15:13:00] [info] node.go:621 ELASTICO/Elastico/network.(*Node).initCommission [Network] 节点Node4初始化委员会信息完成，进入pbft共识阶段
+[2025-07-14 15:13:00] [info] node.go:710 ELASTICO/Elastico/network.(*Node).onReceiveCommissionMenu [Network] 节点Node4已收到1个相同的委员会目录消息，需要3个才能初始化

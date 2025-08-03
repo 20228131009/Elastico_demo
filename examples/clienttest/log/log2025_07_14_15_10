@@ -1,0 +1,5 @@
+[2025-07-14 15:10:18] [info] main.go:20 main.main 初始化客户端日志
+[2025-07-14 15:10:36] [info] client.go:187 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Alice To:Bob Value:100 TxID:0x8f3ac2468f3b9077162f651ae4bc0ee9615ffd880ab63917b396bc6f2ebfde6f
+
+[2025-07-14 15:10:54] [info] client.go:187 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Alice To:Dave Value:10 TxID:0x1247f02255769088d3f49f9befd4c0a9371e382ef9b59a052f01dfbe7f9b0dd3
+

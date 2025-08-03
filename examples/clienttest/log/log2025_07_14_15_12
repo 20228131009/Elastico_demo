@@ -1,0 +1,12 @@
+[2025-07-14 15:12:11] [info] client.go:187 ELASTICO/Elastico/client.(*Client).SendTransaction [Client] 客户端广播交易请求: From:Bob To:Dave Value:10 TxID:0x5aacba91053adb01b95d0671fd85989b8ebd999476b994f8d116bf68891c1ede
+
+[2025-07-14 15:12:28] [info] client.go:91 ELASTICO/Elastico/client.NewClient.func1 [Client] 为交易 0x5aacba91053adb01b95d0671fd85989b8ebd999476b994f8d116bf68891c1ede 创建新的响应状态
+[2025-07-14 15:12:28] [info] client.go:137 ELASTICO/Elastico/client.NewClient.func1 [Client] 交易 0x5aacba91053adb01b95d0671fd85989b8ebd999476b994f8d116bf68891c1ede 已收到超过半数节点返回相同结果(成功)，成功节点数: 5，失败节点数: 0
+
+[2025-07-14 15:12:28] [info] client.go:141 ELASTICO/Elastico/client.NewClient.func1 [Client] 执行结果: {
+"nodeID": "ALL NODES",
+"timeStamp": 1752477131,
+"result": "0x5aacba91053adb01b95d0671fd85989b8ebd999476b994f8d116bf68891c1ede",
+"error": "nil"
+}
+

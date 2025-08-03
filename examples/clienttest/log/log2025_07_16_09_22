@@ -1,0 +1,36 @@
+[2025-07-16 09:22:19] [info] client.go:100 ELASTICO/Elastico/client.NewClient.func1 [Client] 为交易 0xbdd1fcdd5db7f6fe658b1b7e10ef06fd50dbaf102e2ec5429d3741ba83961676 创建新的响应状态
+[2025-07-16 09:22:19] [info] client.go:194 ELASTICO/Elastico/client.NewClient.func1 [Client] 交易 0xbdd1fcdd5db7f6fe658b1b7e10ef06fd50dbaf102e2ec5429d3741ba83961676 已收到超过半数节点返回相同结果(成功)，成功节点数: 5，失败节点数: 0
+
+[2025-07-16 09:22:19] [info] client.go:198 ELASTICO/Elastico/client.NewClient.func1 [Client] 执行结果: {
+"nodeID": "ALL NODES",
+"timeStamp": 1752628904,
+"result": "0xbdd1fcdd5db7f6fe658b1b7e10ef06fd50dbaf102e2ec5429d3741ba83961676",
+"error": "nil",
+"data": {
+"Alice": {
+"Address": "Alice",
+"Balance": 1000,
+"Nonce": 0,
+"Storage": {}
+},
+"Bob": {
+"Address": "Bob",
+"Balance": 500,
+"Nonce": 0,
+"Storage": {}
+},
+"Charlie": {
+"Address": "Charlie",
+"Balance": 800,
+"Nonce": 0,
+"Storage": {}
+},
+"Dave": {
+"Address": "Dave",
+"Balance": 600,
+"Nonce": 0,
+"Storage": {}
+}
+}
+}
+

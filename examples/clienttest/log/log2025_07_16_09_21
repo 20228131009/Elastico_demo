@@ -1,0 +1,3 @@
+[2025-07-16 09:21:23] [info] main.go:23 main.main 初始化客户端日志
+[2025-07-16 09:21:44] [info] client.go:279 ELASTICO/Elastico/client.(*Client).SendQueryTransaction [Client] 客户端广播查询交易请求: From: TxID:0xbdd1fcdd5db7f6fe658b1b7e10ef06fd50dbaf102e2ec5429d3741ba83961676
+

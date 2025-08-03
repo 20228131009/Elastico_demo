@@ -1,0 +1,118 @@
+[2025-07-14 10:36:02] [info] pow_impl.go:160 ELASTICO/Elastico/consensus/pow.(*PowMachine).mineNewBlock Mined new Nonce 5640995308936572094 (十六进制: 4e48d758a0cf2cbe) and EpochRandomness 3237017143831458595 with hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420
+[2025-07-14 10:36:02] [info] node.go:277 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node2挖矿成功，停止挖矿
+[2025-07-14 10:36:02] [info] pow_impl.go:132 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node2) mining stopped
+[2025-07-14 10:36:02] [info] node.go:285 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node2挖矿成功,准备发送Nonce:5640995308936572094
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node1)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node3)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node4)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node5)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node6)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node7)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node8)获取的POW Msg: NodeID:(38272cb877e0c8235d230a55601afe93af8894e5ff9a05096724f87b94605588f8fc0932102a43bf520bfc0d6971780b2f72037aed974a084f63f92eed7231df), Nonce:(%!d(string=5640995308936572094))
+
+[2025-07-14 10:36:02] [info] node.go:295 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node2加入目录委员会
+[2025-07-14 10:36:02] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node2等待挖矿结果...
+[2025-07-14 10:36:02] [info] pow_impl.go:108 ELASTICO/Elastico/consensus/pow.(*PowMachine).StartMining.func1 PowMachine(Node2) mining goroutine stopped
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:03] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node2的PoW结果，Nonce: 5640995308936572094,EpochRandomness: 3237017143831458595, Hash: 000000cbc2168e80da27ec6c7b1462a0eda6d512e96feba98193b4b99be84420, 有效性: true
+[2025-07-14 10:36:09] [info] pow_impl.go:160 ELASTICO/Elastico/consensus/pow.(*PowMachine).mineNewBlock Mined new Nonce 880076624529455518 (十六进制: 0c36a906f433f99e) and EpochRandomness 3237017143831458595 with hash: 000000c7e4c28e7abebf2d580a31c56ae72d8a5b8e41779100db720434e7d244
+[2025-07-14 10:36:09] [info] node.go:277 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node1挖矿成功，停止挖矿
+[2025-07-14 10:36:09] [info] pow_impl.go:132 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node1) mining stopped
+[2025-07-14 10:36:09] [info] node.go:285 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node1挖矿成功,准备发送Nonce:880076624529455518
+[2025-07-14 10:36:09] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node4)获取的POW Msg: NodeID:(9a2b77de7a37166d95d2073b4889766879204414d535f4f0d4be0703f10f1d88a2eb6b0f4a84f4bbfbf3b3395dbb3c4719dd8a4a0850050a04d4a789c006748f), Nonce:(%!d(string=880076624529455518))
+
+[2025-07-14 10:36:09] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node6)获取的POW Msg: NodeID:(9a2b77de7a37166d95d2073b4889766879204414d535f4f0d4be0703f10f1d88a2eb6b0f4a84f4bbfbf3b3395dbb3c4719dd8a4a0850050a04d4a789c006748f), Nonce:(%!d(string=880076624529455518))
+
+[2025-07-14 10:36:09] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node8)获取的POW Msg: NodeID:(9a2b77de7a37166d95d2073b4889766879204414d535f4f0d4be0703f10f1d88a2eb6b0f4a84f4bbfbf3b3395dbb3c4719dd8a4a0850050a04d4a789c006748f), Nonce:(%!d(string=880076624529455518))
+
+[2025-07-14 10:36:09] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node2)获取的POW Msg: NodeID:(9a2b77de7a37166d95d2073b4889766879204414d535f4f0d4be0703f10f1d88a2eb6b0f4a84f4bbfbf3b3395dbb3c4719dd8a4a0850050a04d4a789c006748f), Nonce:(%!d(string=880076624529455518))
+
+[2025-07-14 10:36:09] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node1等待挖矿结果...
+[2025-07-14 10:36:09] [info] pow_impl.go:108 ELASTICO/Elastico/consensus/pow.(*PowMachine).StartMining.func1 PowMachine(Node1) mining goroutine stopped
+[2025-07-14 10:36:09] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node1的PoW结果，Nonce: 880076624529455518,EpochRandomness: 3237017143831458595, Hash: 000000c7e4c28e7abebf2d580a31c56ae72d8a5b8e41779100db720434e7d244, 有效性: true
+[2025-07-14 10:36:09] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node1的PoW结果，Nonce: 880076624529455518,EpochRandomness: 3237017143831458595, Hash: 000000c7e4c28e7abebf2d580a31c56ae72d8a5b8e41779100db720434e7d244, 有效性: true
+[2025-07-14 10:36:09] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node1的PoW结果，Nonce: 880076624529455518,EpochRandomness: 3237017143831458595, Hash: 000000c7e4c28e7abebf2d580a31c56ae72d8a5b8e41779100db720434e7d244, 有效性: true
+[2025-07-14 10:36:09] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node1的PoW结果，Nonce: 880076624529455518,EpochRandomness: 3237017143831458595, Hash: 000000c7e4c28e7abebf2d580a31c56ae72d8a5b8e41779100db720434e7d244, 有效性: true
+[2025-07-14 10:36:09] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node1)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:09] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node1)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:09] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node1)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:09] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node1的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:09] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node1)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:09] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node1的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:09] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node1的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:09] [info] node.go:536 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node1成功加入委员会2
+[2025-07-14 10:36:26] [info] pow_impl.go:160 ELASTICO/Elastico/consensus/pow.(*PowMachine).mineNewBlock Mined new Nonce 494381565647146643 (十六进制: 06dc656a23e64e93) and EpochRandomness 3237017143831458595 with hash: 000000968631c2d4e177671a4feb9b649da0245ed2f64e19f36444c9280c5f1c
+[2025-07-14 10:36:26] [info] node.go:277 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node7挖矿成功，停止挖矿
+[2025-07-14 10:36:26] [info] pow_impl.go:132 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node7) mining stopped
+[2025-07-14 10:36:26] [info] node.go:285 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node7挖矿成功,准备发送Nonce:494381565647146643
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node4)获取的POW Msg: NodeID:(a2665282e1896e01bffd511869ca0c8cb3374d203784740806bb36bc2b73499b98f8543ca71e10f156b0a869386863dbddcf3c16f672759fcb967338f73f9dd3), Nonce:(%!d(string=494381565647146643))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node6)获取的POW Msg: NodeID:(a2665282e1896e01bffd511869ca0c8cb3374d203784740806bb36bc2b73499b98f8543ca71e10f156b0a869386863dbddcf3c16f672759fcb967338f73f9dd3), Nonce:(%!d(string=494381565647146643))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node8)获取的POW Msg: NodeID:(a2665282e1896e01bffd511869ca0c8cb3374d203784740806bb36bc2b73499b98f8543ca71e10f156b0a869386863dbddcf3c16f672759fcb967338f73f9dd3), Nonce:(%!d(string=494381565647146643))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node2)获取的POW Msg: NodeID:(a2665282e1896e01bffd511869ca0c8cb3374d203784740806bb36bc2b73499b98f8543ca71e10f156b0a869386863dbddcf3c16f672759fcb967338f73f9dd3), Nonce:(%!d(string=494381565647146643))
+
+[2025-07-14 10:36:26] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node7等待挖矿结果...
+[2025-07-14 10:36:26] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node7的PoW结果，Nonce: 494381565647146643,EpochRandomness: 3237017143831458595, Hash: 000000968631c2d4e177671a4feb9b649da0245ed2f64e19f36444c9280c5f1c, 有效性: true
+[2025-07-14 10:36:26] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node7的PoW结果，Nonce: 494381565647146643,EpochRandomness: 3237017143831458595, Hash: 000000968631c2d4e177671a4feb9b649da0245ed2f64e19f36444c9280c5f1c, 有效性: true
+[2025-07-14 10:36:26] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node7的PoW结果，Nonce: 494381565647146643,EpochRandomness: 3237017143831458595, Hash: 000000968631c2d4e177671a4feb9b649da0245ed2f64e19f36444c9280c5f1c, 有效性: true
+[2025-07-14 10:36:26] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node7的PoW结果，Nonce: 494381565647146643,EpochRandomness: 3237017143831458595, Hash: 000000968631c2d4e177671a4feb9b649da0245ed2f64e19f36444c9280c5f1c, 有效性: true
+[2025-07-14 10:36:26] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node7)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node7)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:26] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node7的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:26] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node7的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:26] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node7)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node7)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:26] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node7的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:26] [info] node.go:536 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node7成功加入委员会2
+[2025-07-14 10:36:26] [info] pow_impl.go:108 ELASTICO/Elastico/consensus/pow.(*PowMachine).StartMining.func1 PowMachine(Node7) mining goroutine stopped
+[2025-07-14 10:36:26] [info] pow_impl.go:160 ELASTICO/Elastico/consensus/pow.(*PowMachine).mineNewBlock Mined new Nonce 4972141130341340860 (十六进制: 45009803b71ad6bc) and EpochRandomness 3237017143831458595 with hash: 0000003bc71260655d709dae356b92eab43c219fa8264b6286bbf94abfc292d0
+[2025-07-14 10:36:26] [info] node.go:277 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node3挖矿成功，停止挖矿
+[2025-07-14 10:36:26] [info] pow_impl.go:132 ELASTICO/Elastico/consensus/pow.(*PowMachine).StopMining PowMachine(Node3) mining stopped
+[2025-07-14 10:36:26] [info] node.go:285 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node3挖矿成功,准备发送Nonce:4972141130341340860
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node4)获取的POW Msg: NodeID:(f0e5f2c0dc3b10d36355ac4c0e1017f023dca11f0ad788a6c3d51469bfb5097b00e3b8190f98809e1e41cb8e043d62970febb70d7c17ee3c89491707f76274ce), Nonce:(%!d(string=4972141130341340860))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node6)获取的POW Msg: NodeID:(f0e5f2c0dc3b10d36355ac4c0e1017f023dca11f0ad788a6c3d51469bfb5097b00e3b8190f98809e1e41cb8e043d62970febb70d7c17ee3c89491707f76274ce), Nonce:(%!d(string=4972141130341340860))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node8)获取的POW Msg: NodeID:(f0e5f2c0dc3b10d36355ac4c0e1017f023dca11f0ad788a6c3d51469bfb5097b00e3b8190f98809e1e41cb8e043d62970febb70d7c17ee3c89491707f76274ce), Nonce:(%!d(string=4972141130341340860))
+
+[2025-07-14 10:36:26] [info] consensusInterface.go:186 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPow.func7 当前节点(Node2)获取的POW Msg: NodeID:(f0e5f2c0dc3b10d36355ac4c0e1017f023dca11f0ad788a6c3d51469bfb5097b00e3b8190f98809e1e41cb8e043d62970febb70d7c17ee3c89491707f76274ce), Nonce:(%!d(string=4972141130341340860))
+
+[2025-07-14 10:36:26] [info] node.go:265 ELASTICO/Elastico/network.(*Node).mining [Network] 节点Node3等待挖矿结果...
+[2025-07-14 10:36:26] [info] pow_impl.go:108 ELASTICO/Elastico/consensus/pow.(*PowMachine).StartMining.func1 PowMachine(Node3) mining goroutine stopped
+[2025-07-14 10:36:27] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node3的PoW结果，Nonce: 4972141130341340860,EpochRandomness: 3237017143831458595, Hash: 0000003bc71260655d709dae356b92eab43c219fa8264b6286bbf94abfc292d0, 有效性: true
+[2025-07-14 10:36:27] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node3的PoW结果，Nonce: 4972141130341340860,EpochRandomness: 3237017143831458595, Hash: 0000003bc71260655d709dae356b92eab43c219fa8264b6286bbf94abfc292d0, 有效性: true
+[2025-07-14 10:36:27] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node3的PoW结果，Nonce: 4972141130341340860,EpochRandomness: 3237017143831458595, Hash: 0000003bc71260655d709dae356b92eab43c219fa8264b6286bbf94abfc292d0, 有效性: true
+[2025-07-14 10:36:27] [info] node.go:337 ELASTICO/Elastico/network.(*Node).acceptPow [Network] 验证节点Node3的PoW结果，Nonce: 4972141130341340860,EpochRandomness: 3237017143831458595, Hash: 0000003bc71260655d709dae356b92eab43c219fa8264b6286bbf94abfc292d0, 有效性: true
+[2025-07-14 10:36:27] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node3)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:27] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node3)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:27] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node3的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:27] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node3的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:27] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node3)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:27] [info] consensusInterface.go:201 ELASTICO/Elastico/network.(*ConsensusNode).InitRouter.GetPowReply.func8 当前节点(Node3)获取的POW Reply Msg: CommissionID:(2), Passed:(true)
+
+[2025-07-14 10:36:27] [info] node.go:528 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node3的PoW结果被接受，委员会ID=2
+[2025-07-14 10:36:27] [info] node.go:536 ELASTICO/Elastico/network.(*Node).initCommissionID [Network] 节点Node3成功加入委员会2
